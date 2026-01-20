@@ -205,8 +205,4 @@ This project demonstrates how **Operations Research techniques** can significant
 
 ---
 
-## 📌 Author
-
-**TechParts Supply Chain Optimization System**
-Academic / Industrial Optimization Project
 
